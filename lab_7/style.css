@@ -1,0 +1,16 @@
+/* Checkpoint: початкова стадія */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+.addresses-wrapper {
+    padding: 20px;
+
+}
+.address__icon {
+    width: 70px;
+}
+.address__status {
+    width: 32px;
+}
