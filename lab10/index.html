@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sweet Dreams - торти, тістечка та інші десерти на замовлення">
+  <title>Sweet Dreams - кондитерська мрії</title>
+  <link rel="icon" href="images/icon.svg">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Infant:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Шапка сайту з меню -->
+  <header class="header">
+    <div class="container header__inner">
+      <a class="logo" href="#home">Sweet Dreams</a>
+      <button class="menu-btn" id="menuBtn" type="button" aria-label="Меню" aria-expanded="false">&#9776;</button>
+      <nav class="nav" id="nav">
+        <a href="#products">Продукція</a>
+        <a href="#advantages">Переваги</a>
+        <a href="#gallery">Галерея</a>
+        <a href="#contacts">Контакти</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Головний екран -->
+    <section class="hero" id="home">
+      <div class="container hero__inner">
+        <div class="hero__text">
+          <h1>Кондитерська мрії</h1>
+          <p>Готуємо торти, тістечка та інші солодощі на замовлення для свят і просто для гарного настрою.</p>
+          <a class="btn" href="#contacts">Замовити торт</a>
+        </div>
+        <img class="hero__img" src="images/cake-birthday.jpg" alt="Білий торт зі свічкою та квіткою">
+      </div>
+    </section>
+
+    <!-- Наша продукція -->
+    <section class="section" id="products">
+      <div class="container">
+        <h2>Наша продукція</h2>
+        <div class="filters">
+          <button class="filter active" type="button" data-filter="all">Усе</button>
+          <button class="filter" type="button" data-filter="cake">Торти</button>
+          <button class="filter" type="button" data-filter="pastry">Тістечка</button>
+        </div>
+        <div class="cards">
+          <article class="card" data-category="cake">
+            <img src="images/cake-chocolate.jpg" alt="Шматок шоколадного торта">
+            <h3>Шоколадний торт</h3>
+            <p>Вологий шоколадний бісквіт і ніжний шоколадний крем.</p>
+            <p class="price">650 грн / кг</p>
+            <button class="btn order-btn" type="button" data-product="Шоколадний торт">Замовити</button>
+          </article>
+          <article class="card" data-category="cake">
+            <img src="images/cake-strawberry.jpg" alt="Шматок полуничного торта">
+            <h3>Полуничний торт</h3>
+            <p>Ніжний бісквіт, збиті вершки та свіжа полуниця.</p>
+            <p class="price">700 грн / кг</p>
+            <button class="btn order-btn" type="button" data-product="Полуничний торт">Замовити</button>
+          </article>
+          <article class="card" data-category="cake">
+            <img src="images/cheesecake.jpg" alt="Ягідний чизкейк">
+            <h3>Ягідний чизкейк</h3>
+            <p>Вершковий сир, пісочна основа та свіжі ягоди.</p>
+            <p class="price">750 грн / кг</p>
+            <button class="btn order-btn" type="button" data-product="Ягідний чизкейк">Замовити</button>
+          </article>
+          <article class="card" data-category="pastry">
+            <img src="images/cupcake.jpg" alt="Капкейки з кремом">
+            <h3>Капкейк</h3>
+            <p>Шоколадний кекс із вершковим кремом.</p>
+            <p class="price">60 грн / шт</p>
+            <button class="btn order-btn" type="button" data-product="Капкейк">Замовити</button>
+          </article>
+          <article class="card" data-category="pastry">
+            <img src="images/macarons.jpg" alt="Шоколадні макаруни">
+            <h3>Макаруни</h3>
+            <p>Мигдальне печиво з різними начинками.</p>
+            <p class="price">45 грн / шт</p>
+            <button class="btn order-btn" type="button" data-product="Макаруни">Замовити</button>
+          </article>
+          <article class="card" data-category="pastry">
+            <img src="images/eclair.jpg" alt="Еклери з шоколадною глазур'ю">
+            <h3>Еклер</h3>
+            <p>Заварне тісто, ніжний крем і шоколадна глазур.</p>
+            <p class="price">55 грн / шт</p>
+            <button class="btn order-btn" type="button" data-product="Еклер">Замовити</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Наші переваги -->
+    <section class="section section--pink" id="advantages">
+      <div class="container">
+        <h2>Наші переваги</h2>
+        <ul class="advantages">
+          <li>
+            <h3>Свіжі інгредієнти</h3>
+            <p>Використовуємо натуральні вершки, масло, ягоди та шоколад.</p>
+          </li>
+          <li>
+            <h3>Індивідуальний дизайн</h3>
+            <p>Прикрасимо десерт так, як ви захочете.</p>
+          </li>
+          <li>
+            <h3>Виготовлення на замовлення</h3>
+            <p>Печемо саме до вашої дати, тому десерт завжди свіжий.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Галерея робіт -->
+    <section class="section" id="gallery">
+      <div class="container">
+        <h2>Галерея робіт</h2>
+        <p class="hint">Натисніть на зображення, щоб збільшити його.</p>
+        <div class="gallery">
+          <button class="gallery__item" type="button"><img src="images/cake-wedding.jpg" alt="Весільний торт"></button>
+          <button class="gallery__item" type="button"><img src="images/cake-birthday.jpg" alt="Торт на день народження"></button>
+          <button class="gallery__item" type="button"><img src="images/donuts.jpg" alt="Пончики з глазур'ю"></button>
+          <button class="gallery__item" type="button"><img src="images/croissant.jpg" alt="Круасан"></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Контакти та форма замовлення -->
+    <section class="section section--pink" id="contacts">
+      <div class="container contacts">
+        <div>
+          <h2>Контакти</h2>
+          <p>Залиште заявку у формі або зв'яжіться з нами:</p>
+          <p>Телефон: <a href="tel:+380000000000">+380 (00) 000-00-00</a></p>
+          <p>Пошта: <a href="mailto:hello@example.com">hello@example.com</a></p>
+          <p>Instagram: @sweet_dreams_example</p>
+        </div>
+        <form class="form" id="orderForm" novalidate>
+          <label for="name">Ваше ім'я</label>
+          <input type="text" id="name" autocomplete="name">
+
+          <label for="phone">Телефон</label>
+          <input type="tel" id="phone" placeholder="0501234567" autocomplete="tel">
+
+          <label for="product">Десерт</label>
+          <select id="product">
+            <option value="">Оберіть десерт</option>
+            <option>Шоколадний торт</option>
+            <option>Полуничний торт</option>
+            <option>Ягідний чизкейк</option>
+            <option>Капкейк</option>
+            <option>Макаруни</option>
+            <option>Еклер</option>
+          </select>
+
+          <button class="btn" type="submit">Надіслати замовлення</button>
+          <p class="message" id="message" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2026 Sweet Dreams. Рибаков Павло</p>
+  </footer>
+
+  <!-- Вікно зі збільшеним зображенням -->
+  <div class="modal" id="modal">
+    <button class="modal__close" id="modalClose" type="button" aria-label="Закрити">&times;</button>
+    <img id="modalImg" src="images/cake-wedding.jpg" alt="">
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
